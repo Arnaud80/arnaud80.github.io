@@ -373,6 +373,35 @@ a:hover {
   font-weight: 600;
 }
 
+/* ---------- DuduCorp ---------- */
+
+.duducorp-card {
+  max-width: 760px;
+  padding: 28px;
+}
+
+.duducorp-card:hover {
+  transform: none;
+}
+
+.duducorp-logo {
+  display: block;
+  height: 46px;
+  width: auto;
+  margin-bottom: 20px;
+}
+
+.duducorp-card p {
+  color: var(--text-secondary);
+  font-size: 0.98rem;
+  margin-bottom: 14px;
+}
+
+.duducorp-card p:last-child {
+  margin-bottom: 0;
+  color: var(--text);
+}
+
 /* ---------- Contact ---------- */
 
 .section-contact {
