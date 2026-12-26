@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" role="img" aria-label="Aperçu de TidyKinly : suivi de la propreté des pièces de la maison">
+  <!-- Fond aux couleurs de TidyKinly -->
+  <rect width="640" height="400" rx="24" fill="#fffaf3"/>
+
+  <!-- Mascotte maison -->
+  <g transform="translate(66 58)">
+    <path d="M -34 2 L 0 -30 L 34 2 Z" fill="#984531"/>
+    <rect x="-26" y="2" width="52" height="42" rx="10" fill="#fce6a4"/>
+    <rect x="-7" y="22" width="14" height="22" rx="3" fill="#984531"/>
+    <circle cx="-10" cy="14" r="3.4" fill="#183c29"/>
+    <circle cx="10" cy="14" r="3.4" fill="#183c29"/>
+    <path d="M -7 22 Q 0 28 7 22" fill="none" stroke="#183c29" stroke-width="2.6" stroke-linecap="round"/>
+    <circle cx="-17" cy="20" r="4" fill="#e9a47e" opacity="0.7"/>
+    <circle cx="17" cy="20" r="4" fill="#e9a47e" opacity="0.7"/>
+  </g>
+  <text x="122" y="66" font-size="27" font-weight="700" fill="#183c29">TidyKinly</text>
+
+  <!-- Badge points -->
+  <g>
+    <rect x="472" y="38" width="128" height="40" rx="20" fill="#feedba"/>
+    <path d="M 496 50 l 4.2 8.6 9.5 1.4 -6.9 6.7 1.6 9.4 -8.4 -4.4 -8.4 4.4 1.6 -9.4 -6.9 -6.7 9.5 -1.4 Z" fill="#e9a47e"/>
+    <text x="520" y="64" font-size="17" font-weight="700" fill="#984531">+20 pts</text>
+  </g>
+
+  <!-- Titre + score global -->
+  <text x="40" y="132" font-size="30" font-weight="700" fill="#183c29">Ma maison</text>
+  <text x="598" y="132" font-size="22" font-weight="700" text-anchor="end" fill="#1d572f">78 %</text>
+  <rect x="40" y="146" width="560" height="14" rx="7" fill="#e9dfd0"/>
+  <rect x="40" y="146" width="437" height="14" rx="7" fill="#1d572f"/>
+
+  <!-- Pièces -->
+  <g font-size="18">
+    <text x="40" y="202" fill="#183c29">Salon</text>
+    <text x="598" y="202" text-anchor="end" font-weight="700" fill="#1d572f">85 %</text>
+    <rect x="40" y="214" width="560" height="12" rx="6" fill="#efe6d4"/>
+    <rect x="40" y="214" width="476" height="12" rx="6" fill="#1d572f"/>
+
+    <text x="40" y="262" fill="#183c29">Cuisine</text>
+    <text x="598" y="262" text-anchor="end" font-weight="700" fill="#b07a45">62 %</text>
+    <rect x="40" y="274" width="560" height="12" rx="6" fill="#efe6d4"/>
+    <rect x="40" y="274" width="347" height="12" rx="6" fill="#e9a47e"/>
+
+    <text x="40" y="322" fill="#183c29">Salle de bain</text>
+    <text x="598" y="322" text-anchor="end" font-weight="700" fill="#984531">45 %</text>
+    <rect x="40" y="334" width="560" height="12" rx="6" fill="#efe6d4"/>
+    <rect x="40" y="334" width="252" height="12" rx="6" fill="#984531"/>
+  </g>
+</svg>

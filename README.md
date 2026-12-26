@@ -1,0 +1,43 @@
+# duhamel.biz — Portfolio personnel
+
+Site vitrine personnel d'**Arnaud Duhamel** (DuduCorp), hébergé sur GitHub Pages.
+Une seule page statique, en HTML + CSS + JS vanilla, sans framework ni CDN, bilingue FR/EN.
+
+## Aperçu local
+
+```bash
+python3 -m http.server 8000
+# puis ouvrir http://localhost:8000
+```
+
+## Structure
+
+| Fichier | Rôle |
+|---|---|
+| `index.html` | Page unique (ancres `#apps`, `#about`, `#contact`). Chaque texte existe en `data-fr` / `data-en`. |
+| `styles.css` | Thème sombre (dégradé `#0b1020 → #101830`, cartes `#141d38`, accents `#5b8cff → #8f6bff`). Mobile-first. |
+| `script.js` | Bascule FR/EN (boutons de la nav, français par défaut, préférence memorisée). |
+| `assets/thumbnail-*.svg` | Miniatures illustrant OpenRanking et TidyKinly (couleurs de chaque app). |
+| `assets/og-image.png` | Image Open Graph 1200×630. |
+| `favicon.svg` | Icône « D » en dégradé. |
+| `CNAME` | Domaine personnalisé : `www.duhamel.biz`. |
+| `sitemap.xml`, `robots.txt` | SEO de base. |
+
+## Modifier les textes
+
+Les deux versions de chaque texte sont dans `index.html`, attributs `data-fr` et `data-en`.
+Les titres et meta descriptions traduits sont dans `script.js` (`titles`, `descriptions`).
+
+## Déploiement
+
+Ce dépôt est un **site utilisateur** GitHub Pages (`arnaud80.github.io`) : chaque push sur
+`main` est publié automatiquement. Le domaine personnalisé est porté par le fichier `CNAME`.
+
+DNS à configurer chez le registrar :
+
+- `www.duhamel.biz` → `CNAME arnaud80.github.io`
+- `duhamel.biz` → enregistrements `A` : `185.199.108.153`, `185.199.109.153`,
+  `185.199.110.153`, `185.199.111.153`
+
+Une fois le DNS propagé et le certificat émis, activer **Enforce HTTPS**
+dans *Settings → Pages*.
