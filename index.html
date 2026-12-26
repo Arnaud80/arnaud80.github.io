@@ -3,6 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="author" content="Arnaud Duhamel">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0b1020">
   <title>Arnaud Duhamel — Développeur passionné | DuduCorp</title>
   <meta name="description" content="Portfolio d'Arnaud Duhamel, développeur passionné : découvrez ses applications OpenRanking et TidyKinly, son parcours et ses projets personnels.">
   <link rel="canonical" href="https://www.duhamel.biz/">
@@ -10,17 +13,77 @@
   <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://www.duhamel.biz/">
+  <meta property="og:site_name" content="DuduCorp">
   <meta property="og:title" content="Arnaud Duhamel — Développeur passionné | DuduCorp">
   <meta property="og:description" content="Portfolio d'Arnaud Duhamel, développeur passionné : découvrez ses applications OpenRanking et TidyKinly, son parcours et ses projets personnels.">
   <meta property="og:image" content="https://www.duhamel.biz/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="Arnaud Duhamel — Développeur passionné · DuduCorp">
   <meta property="og:locale" content="fr_FR">
   <meta property="og:locale:alternate" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Arnaud Duhamel — Développeur passionné | DuduCorp">
+  <meta name="twitter:description" content="Portfolio d'Arnaud Duhamel, développeur passionné : découvrez ses applications OpenRanking et TidyKinly, son parcours et ses projets personnels.">
+  <meta name="twitter:image" content="https://www.duhamel.biz/assets/og-image.png">
+  <meta name="twitter:image:alt" content="Arnaud Duhamel — Développeur passionné · DuduCorp">
 
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="stylesheet" href="styles.css">
+
+  <!-- Données structurées Schema.org -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://www.duhamel.biz/#person",
+        "name": "Arnaud Duhamel",
+        "url": "https://www.duhamel.biz/",
+        "email": "mailto:contact@duhamel.biz",
+        "jobTitle": "Senior Group Product Manager",
+        "worksFor": { "@type": "Organization", "name": "Décathlon" },
+        "knowsLanguage": ["fr", "en"],
+        "sameAs": [
+          "https://github.com/Arnaud80",
+          "https://www.linkedin.com/in/arnaud-duhamel-0123a51b/",
+          "https://x.com/Arnaud_Duhamel"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.duhamel.biz/#website",
+        "url": "https://www.duhamel.biz/",
+        "name": "Arnaud Duhamel — DuduCorp",
+        "inLanguage": ["fr", "en"],
+        "author": { "@id": "https://www.duhamel.biz/#person" }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "OpenRanking",
+        "url": "https://www.openranking.fr",
+        "applicationCategory": "SportsApplication",
+        "operatingSystem": "Web",
+        "description": "Classement ELO communautaire et mixte pour joueurs amateurs de tennis, avec défis directs et tournois entre amis.",
+        "author": { "@id": "https://www.duhamel.biz/#person" }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "TidyKinly",
+        "url": "https://tidykinly.vercel.app",
+        "applicationCategory": "LifestyleApplication",
+        "operatingSystem": "Web",
+        "description": "Application familiale de suivi des tâches ménagères : propreté du foyer pièce par pièce, tâches en libre-service et contribution de chacun en points.",
+        "inLanguage": ["fr", "en"],
+        "author": { "@id": "https://www.duhamel.biz/#person" }
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
 
@@ -65,7 +128,7 @@
                data-fr-alt="Capture d'écran de la page d'accueil d'OpenRanking : classement ELO du tennis amateur" data-en-alt="Screenshot of the OpenRanking home page: amateur tennis ELO leaderboard"
                alt="Capture d'écran de la page d'accueil d'OpenRanking : classement ELO du tennis amateur">
           <div class="card-body">
-            <h3>OpenRanking</h3>
+            <h4>OpenRanking</h4>
             <p data-fr="Au départ, une envie simple : offrir aux joueurs amateurs de tennis une alternative gratuite et communautaire au classement fédéral. OpenRanking classe tout le monde dans un classement ELO mixte unique, et permet de se défier directement ou d'organiser des tournois entre amis." data-en="It started with a simple idea: give amateur tennis players a free, community-driven alternative to the federal ranking. OpenRanking ranks everyone in a single mixed ELO leaderboard, and lets players challenge each other directly or organize tournaments with friends.">Au départ, une envie simple : offrir aux joueurs amateurs de tennis une alternative gratuite et communautaire au classement fédéral. OpenRanking classe tout le monde dans un classement ELO mixte unique, et permet de se défier directement ou d'organiser des tournois entre amis.</p>
             <ul class="tags">
               <li>Next.js</li>
@@ -85,7 +148,7 @@
                data-fr-alt="Capture d'écran de la page d'accueil de TidyKinly : une maison entretenue ensemble, des efforts reconnus pour chacun" data-en-alt="Screenshot of the TidyKinly home page: a home maintained together, everyone's efforts recognised"
                alt="Capture d'écran de la page d'accueil de TidyKinly : une maison entretenue ensemble, des efforts reconnus pour chacun">
           <div class="card-body">
-            <h3>TidyKinly</h3>
+            <h4>TidyKinly</h4>
             <p data-fr="Partie d'un constat quotidien : faire participer toute la famille aux tâches de la maison, y compris les enfants sans téléphone. TidyKinly visualise la propreté du foyer pièce par pièce, propose les tâches en libre-service et valorise la contribution de chacun en points." data-en="It started from an everyday observation: getting the whole family to pitch in with household chores, including kids without a phone. TidyKinly shows how clean each room is, offers self-service tasks and rewards everyone's contribution with points.">Partie d'un constat quotidien : faire participer toute la famille aux tâches de la maison, y compris les enfants sans téléphone. TidyKinly visualise la propreté du foyer pièce par pièce, propose les tâches en libre-service et valorise la contribution de chacun en points.</p>
             <ul class="tags">
               <li>TypeScript</li>
@@ -110,7 +173,7 @@
                data-fr-alt="Capture d'écran de DuduOs démarré dans QEMU : affichage des informations système (CPU, RAM, SMBIOS)" data-en-alt="Screenshot of DuduOs booted in QEMU: system information display (CPU, RAM, SMBIOS)"
                alt="Capture d'écran de DuduOs démarré dans QEMU : affichage des informations système (CPU, RAM, SMBIOS)">
           <div class="card-body">
-            <h3>DuduOs</h3>
+            <h4>DuduOs</h4>
             <p data-fr="Mon voyage dans la création de mon propre système d'exploitation, juste pour le fun et pour apprendre. Du kernel 32 bits lancé par Grub au bootloader UEFI écrit en assembleur, en passant par le 64 bits avec Limine : chaque étape m'a appris quelque chose — cross-compilation, multiboot, UEFI… le tout inspiré par le wiki osdev.org." data-en="My journey building my own operating system, just for fun and to learn. From a 32-bit kernel booted by Grub to a UEFI bootloader written in assembly, via 64-bit with Limine: each step taught me something — cross-compilation, multiboot, UEFI… all inspired by the osdev.org wiki.">Mon voyage dans la création de mon propre système d'exploitation, juste pour le fun et pour apprendre. Du kernel 32 bits lancé par Grub au bootloader UEFI écrit en assembleur, en passant par le 64 bits avec Limine : chaque étape m'a appris quelque chose — cross-compilation, multiboot, UEFI… le tout inspiré par le wiki osdev.org.</p>
             <ul class="tags">
               <li>C</li>
@@ -129,7 +192,7 @@
                data-fr-alt="Reconstitution de l'interface de DuduTracker d'après son code source (données d'exemple)" data-en-alt="Reconstitution of the DuduTracker interface from its source code (sample data)"
                alt="Reconstitution de l'interface de DuduTracker d'après son code source (données d'exemple)">
           <div class="card-body">
-            <h3>DuduTracker</h3>
+            <h4>DuduTracker</h4>
             <p data-fr="Un tracker de poker codé en 2019 : import des historiques de mains PMU Poker en Python, API Node.js adossée à PostgreSQL, interface React temps réel (socket.io) pour consulter ses stats." data-en="A poker tracker coded in 2019: PMU Poker hand history imports in Python, a Node.js API backed by PostgreSQL, and a real-time React interface (socket.io) to review stats.">Un tracker de poker codé en 2019 : import des historiques de mains PMU Poker en Python, API Node.js adossée à PostgreSQL, interface React temps réel (socket.io) pour consulter ses stats.</p>
             <ul class="tags">
               <li>React</li>
@@ -148,7 +211,7 @@
                data-fr-alt="L'article « La Souris » (Progr@zine n°1, 1997) et son illustration d'époque : une souris d'ordinateur" data-en-alt="The 'La Souris' article (Progr@zine issue 1, 1997) and its period illustration: a computer mouse"
                alt="L'article « La Souris » (Progr@zine n°1, 1997) et son illustration d'époque : une souris d'ordinateur">
           <div class="card-body">
-            <h3>LaSouris</h3>
+            <h4>LaSouris</h4>
             <p data-fr="Une archive retrouvée sur le net, remise en ligne avec plaisir : l'article « La Souris » et son code C, publiés dans Progr@zine n°1 (juillet/août 1997) — une bibliothèque pour programmer la souris sous DOS (int 33h, modes texte et SVGA), créditée à ALTAR dans les sources. Un beau morceau des années 90 !" data-en="An archive found on the net, which I was happy to bring back online: the 'La Souris' article and its C code, published in Progr@zine issue 1 (July/August 1997) — a library for programming the mouse under DOS (int 33h, text and SVGA modes), credited to ALTAR in the source. A nice piece of 90s computing!">Une archive retrouvée sur le net, remise en ligne avec plaisir : l'article « La Souris » et son code C, publiés dans Progr@zine n°1 (juillet/août 1997) — une bibliothèque pour programmer la souris sous DOS (int 33h, modes texte et SVGA), créditée à ALTAR dans les sources. Un beau morceau des années 90 !</p>
             <ul class="tags">
               <li>C</li>
