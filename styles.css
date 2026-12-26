@@ -416,6 +416,37 @@ a:hover {
   margin: 0 auto 28px;
 }
 
+.contact-pictos {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.picto {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  border-radius: var(--radius);
+  background: var(--card);
+  border: 1px solid rgba(154, 166, 196, 0.2);
+  color: var(--text-secondary);
+  transition: all 0.2s ease;
+}
+
+.picto:hover {
+  color: var(--accent-1);
+  border-color: var(--accent-1);
+  transform: translateY(-3px);
+}
+
+.picto svg {
+  width: 26px;
+  height: 26px;
+  fill: currentColor;
+}
+
 /* ---------- Pied de page ---------- */
 
 .footer {
