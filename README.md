@@ -17,9 +17,10 @@ python3 -m http.server 8000
 | `index.html` | Page unique (ancres `#apps`, `#about`, `#contact`). Chaque texte existe en `data-fr` / `data-en`. |
 | `styles.css` | Thème sombre (dégradé `#0b1020 → #101830`, cartes `#141d38`, accents `#5b8cff → #8f6bff`). Mobile-first. |
 | `script.js` | Bascule FR/EN (boutons de la nav, français par défaut, préférence memorisée). |
-| `assets/thumbnail-*.svg` | Miniatures illustrant OpenRanking et TidyKinly (couleurs de chaque app). |
+| `assets/logo-duducorp.png` | Logo DuduCorp officiel (repris du site précédent). |
+| `assets/screenshot-*.png` | Captures réelles des pages d'accueil d'OpenRanking et TidyKinly (1200×750). |
 | `assets/og-image.png` | Image Open Graph 1200×630. |
-| `favicon.svg` | Icône « D » en dégradé. |
+| `favicon.ico`, `assets/favicon-32.png`, `apple-touch-icon.png` | Icônes du site déclinées du logo (badge « D </> »). |
 | `CNAME` | Domaine personnalisé : `www.duhamel.biz`. |
 | `sitemap.xml`, `robots.txt` | SEO de base. |
 

@@ -64,21 +64,18 @@ a:hover {
 }
 
 .logo {
-  font-size: 1.3rem;
-  font-weight: 800;
-  color: var(--text);
-  letter-spacing: -0.02em;
+  display: flex;
+  align-items: center;
 }
 
 .logo:hover {
   text-decoration: none;
 }
 
-.logo-accent {
-  background: linear-gradient(90deg, var(--accent-1), var(--accent-2));
-  -webkit-background-clip: text;
-  background-clip: text;
-  color: transparent;
+.logo img {
+  display: block;
+  height: 42px;
+  width: auto;
 }
 
 .nav-links {
