@@ -20,6 +20,7 @@ python3 -m http.server 8000
 | `assets/logo-duducorp.png` | Logo DuduCorp officiel (repris du site précédent). |
 | `assets/screenshot-*.png` | Captures réelles : pages d'accueil d'OpenRanking et TidyKinly, écran de DuduOs dans QEMU (1200×750). |
 | `assets/reconstitution-dudutracker.png` | Reconstitution de l'interface DuduTracker d'après son code source (CSS et structure verbatim, données d'exemple). |
+| `assets/archive-lasouris.png` | Carte « archive » de LaSouris : illustration originale de l'article Progr@zine (1997) extraite du dépôt. |
 | `assets/og-image.png` | Image Open Graph 1200×630. |
 | `favicon.ico`, `assets/favicon-32.png`, `apple-touch-icon.png` | Icônes du site déclinées du logo (badge « D </> »). |
 | `CNAME` | Domaine personnalisé : `www.duhamel.biz`. |
