@@ -44,3 +44,14 @@ DNS à configurer chez le registrar :
 
 Une fois le DNS propagé et le certificat émis, activer **Enforce HTTPS**
 dans *Settings → Pages*.
+
+## CI
+
+La CI GitHub Actions (`.github/workflows/ci.yml`) vérifie la syntaxe JavaScript puis lance
+l'analyse SonarQube Cloud sur `main` et sur les pull requests. La configuration du projet est
+dans `sonar-project.properties`.
+
+Ajouter le secret d'action `SONAR_TOKEN` dans **Settings → Secrets and variables → Actions**
+avec un token SonarQube Cloud autorisé à analyser le projet `Arnaud80_arnaud80.github.io`.
+Les pull requests venant d'un fork exécutent uniquement la validation, car les secrets GitHub
+ne leur sont pas exposés.
