@@ -45,6 +45,20 @@ DNS à configurer chez le registrar :
 Une fois le DNS propagé et le certificat émis, activer **Enforce HTTPS**
 dans *Settings → Pages*.
 
+## Versions et releases
+
+La version courante est `1.0.0`. Elle est enregistrée dans `VERSION` et affichée dans le
+footer sous la forme `v1.0.0`. La CI vérifie le format semver et la cohérence entre ces
+deux emplacements.
+
+Pour une release, mettre à jour ces deux emplacements puis créer un tag Git annoté `vX.Y.Z`
+sur le commit validé. Le tag doit correspondre à la version du commit. Incrémenter selon
+[semver](https://semver.org/lang/fr/) :
+
+- `PATCH` (`1.0.1`) : correction de contenu, de bug, d'accessibilité ou de SEO ;
+- `MINOR` (`1.1.0`) : nouvelle section ou fonctionnalité rétrocompatible ;
+- `MAJOR` (`2.0.0`) : refonte ou changement incompatible, notamment avec les URL et ancres existantes.
+
 ## CI
 
 La CI GitHub Actions (`.github/workflows/ci.yml`) vérifie la syntaxe JavaScript puis lance

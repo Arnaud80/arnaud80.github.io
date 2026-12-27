@@ -26,6 +26,23 @@ jobs:
           node-version: 24
       - name: Vérifier la syntaxe JavaScript
         run: node --check script.js
+      - name: Vérifier la version semver
+        run: |
+          python3 - <<'PY'
+          import re
+          from pathlib import Path
+
+          version = Path('VERSION').read_text(encoding='utf-8').strip()
+          if not re.fullmatch(r'(0|[1-9]\d*)\.(0|[1-9]\d*)\.(0|[1-9]\d*)', version):
+              raise SystemExit(f'Version semver invalide dans VERSION : {version}')
+
+          html = Path('index.html').read_text(encoding='utf-8')
+          footer_versions = re.findall(r'<span class="site-version">v([^<]+)</span>', html)
+          if footer_versions != [version]:
+              raise SystemExit(f'Footer {footer_versions} différent de VERSION ({version})')
+
+          print(f'Version {version} valide et cohérente.')
+          PY
 
   sonarqube:
     name: SonarQube Cloud
