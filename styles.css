@@ -455,12 +455,14 @@ a:hover {
   }
 
   .card,
-  .btn {
+  .btn,
+  .picto {
     transition: none;
   }
 
   .card:hover,
-  .btn:hover {
+  .btn:hover,
+  .picto:hover {
     transform: none;
   }
 }
