@@ -3,6 +3,13 @@
 Site vitrine personnel d'**Arnaud Duhamel** (DuduCorp), hébergé sur GitHub Pages.
 Une seule page statique, en HTML + CSS + JS vanilla, sans framework ni CDN, bilingue FR/EN.
 
+## Qualité du code
+
+[![Quality Gate Sonar](https://sonarcloud.io/api/project_badges/measure?project=Arnaud80_arnaud80.github.io&metric=alert_status)](https://sonarcloud.io/summary/overall?id=Arnaud80_arnaud80.github.io)
+[![Maintenabilité Sonar](https://sonarcloud.io/api/project_badges/measure?project=Arnaud80_arnaud80.github.io&metric=sqale_rating)](https://sonarcloud.io/summary/overall?id=Arnaud80_arnaud80.github.io)
+[![Fiabilité Sonar](https://sonarcloud.io/api/project_badges/measure?project=Arnaud80_arnaud80.github.io&metric=reliability_rating)](https://sonarcloud.io/summary/overall?id=Arnaud80_arnaud80.github.io)
+[![Sécurité Sonar](https://sonarcloud.io/api/project_badges/measure?project=Arnaud80_arnaud80.github.io&metric=security_rating)](https://sonarcloud.io/summary/overall?id=Arnaud80_arnaud80.github.io)
+
 ## Aperçu local
 
 ```bash
